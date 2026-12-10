@@ -1,0 +1,32 @@
+{
+  "_note": "Example only \u2014 copy to config.json and edit with your own channel details. No platform connection, no accounts, no keys.",
+  "api": {
+    "streamelements_api_base_url": "https://api.streamelements.com/kappa/v2",
+    "streamelements_jwt": "",
+    "twitch_client_id": "",
+    "twitch_helix_base_url": "https://api.twitch.tv/helix",
+    "twitch_oauth_token": ""
+  },
+  "channel_name": "Garland Streams",
+  "colours": {
+    "dark_green": "#004D29",
+    "gold": "#FFCD00",
+    "green": "#00703C"
+  },
+  "demo_alert_name": "Alex",
+  "demo_donation_amount_aud": "5.00",
+  "gemini": {
+    "api_key": "",
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta",
+    "model": "gemini-3.8-flash",
+    "pro_model": "gemini-3-pro"
+  },
+  "panels": {
+    "about": "G'day! I'm Garland, streaming games and good yarns from the Sunshine Coast, Queensland. Chill vibes, fair play, everyone welcome.",
+    "rules": "1. Be kind \u2014 no abuse, no spam.\n2. No spoilers without warning.\n3. Keep it family-friendly-ish.\n4. Mods have the final say. Have fun!",
+    "socials": "YouTube: youtube.com/@YourChannel\nTwitch: twitch.tv/YourChannel\nKick: kick.com/YourChannel\nDiscord: discord.gg/YourInvite"
+  },
+  "stream_title": "Chillin' in Coolum \u2014 games, yarns & good vibes",
+  "theme": "green-gold",
+  "version": "1.3.2"
+}
